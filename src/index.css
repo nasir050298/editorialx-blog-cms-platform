@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  @apply bg-edit-ivory text-edit-ink;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.editorial-bg {
+  background: radial-gradient(
+      circle at 10% 0%,
+      rgba(201, 106, 50, 0.12),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 92% 8%,
+      rgba(49, 92, 156, 0.1),
+      transparent 26%
+    ),
+    linear-gradient(135deg, #f8f4ec 0%, #fffdf8 52%, #f3ece1 100%);
+}
+
+.article-prose h2 {
+  @apply mt-10 font-serif text-2xl font-black sm:text-3xl;
+}
+
+.article-prose h3 {
+  @apply mt-8 text-xl font-black sm:text-2xl;
+}
+
+.article-prose p {
+  @apply mt-5 text-base leading-8 text-stone-700 sm:text-lg sm:leading-9;
+}
+
+.article-prose blockquote {
+  @apply my-8 border-l-4 border-edit-orange bg-white p-5 text-xl italic leading-9 shadow-editorial sm:p-6 sm:text-2xl sm:leading-10;
+}
+
+.article-prose pre {
+  @apply my-6 overflow-auto rounded-2xl bg-edit-ink p-5 text-sm text-white;
+}
+
+.article-prose ul {
+  @apply ml-6 mt-5 list-disc text-base leading-8 text-stone-700 sm:text-lg sm:leading-9;
+}
+
+.ed-card {
+  @apply rounded-[1.6rem] border border-edit-line bg-edit-paper shadow-editorial;
+}
+
+.ed-panel {
+  @apply rounded-[1.6rem] border border-edit-line bg-white/90 shadow-editorial backdrop-blur;
+}
+
+.ed-button {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-edit-ink px-5 py-3 font-black text-white transition hover:-translate-y-0.5 hover:bg-edit-orange;
+}
+
+.ed-button-alt {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-edit-line bg-edit-paper px-5 py-3 font-black text-edit-ink transition hover:border-edit-orange hover:text-edit-orange;
+}
+
+.ed-input {
+  @apply w-full rounded-2xl border border-edit-line bg-edit-paper px-4 py-3 text-edit-ink outline-none transition placeholder:text-stone-400 focus:border-edit-orange focus:ring-4 focus:ring-edit-orange/15;
+}
+
+.ed-badge {
+  @apply inline-flex items-center gap-2 rounded-full bg-edit-orange/10 px-3 py-1 text-xs font-black uppercase tracking-[0.13em] text-edit-orange;
+}
+
+.table-th {
+  @apply px-4 py-4 text-left text-xs font-black uppercase tracking-[0.13em] text-stone-500;
+}
+
+.table-td {
+  @apply px-4 py-4 text-sm leading-6 text-stone-700;
+}
